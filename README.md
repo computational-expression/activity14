@@ -103,7 +103,7 @@ Modify the function so it also removes zeros (i.e., only strictly positive numbe
 
 You may choose one of the following options:
 
-1. **Team Option:** Work in a team and submit a photo of your whiteboard solution (white board or paper).
+1. **Team Option:** Work in a team and submit a photo of your whiteboard solution or show the instructor.
 2. **Individual Option:** Submit your whiteboarding work in a markdown file using the provided template (`whiteboard.md`).
 
 See the `whiteboard.md` template in this folder for guidance.
